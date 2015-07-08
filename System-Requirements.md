@@ -8,3 +8,4 @@ Before you attempt to use simdeplower its important to know a few things.
 4. In theory Windows, Linux, and Mac OSX should all work, but at this time **only OSX has been tested**
 5. You should consult VMWare documentation to find out Min CPU and RAM for the VCSA version you are trying to deploy.
 6. You will need to have the VCSA OVA files on your system already. simdeplower **will not** download them from the internet for you.
+7. simdeplower has only been tested on python 2.7.x for best results please use 2.7.x
