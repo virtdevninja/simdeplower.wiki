@@ -1,4 +1,4 @@
-* # System Requirements
+# System Requirements
 
 Before you attempt to use simdeplower its important to know a few things.
 
